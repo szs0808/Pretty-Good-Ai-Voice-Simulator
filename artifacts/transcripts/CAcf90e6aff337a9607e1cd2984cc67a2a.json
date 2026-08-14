@@ -1,0 +1,302 @@
+{
+  "call_sid": "CAcf90e6aff337a9607e1cd2984cc67a2a",
+  "scenario_id": "schedule-new-patient",
+  "started_at": "2026-08-14T05:22:29.359569+00:00",
+  "events": [
+    {
+      "at": "2026-08-14T05:22:33.257331+00:00",
+      "speaker": "patient_bot",
+      "text": "Sure, I understand."
+    },
+    {
+      "at": "2026-08-14T05:22:33.343810+00:00",
+      "speaker": "practice_agent",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "at": "2026-08-14T05:22:35.867041+00:00",
+      "speaker": "practice_agent",
+      "text": "Para espa\u00f1ol oprima el dos."
+    },
+    {
+      "at": "2026-08-14T05:22:36.464331+00:00",
+      "speaker": "patient_bot",
+      "text": "Entendido. Ahora, si prefieres que continuemos en espa\u00f1ol, por favor dime qu\u00e9 necesitas. \u00bfTe gustar\u00eda agendar tu cita ahora?"
+    },
+    {
+      "at": "2026-08-14T05:22:48.431075+00:00",
+      "speaker": "practice_agent",
+      "text": "Would you like to create a demo patient profile?"
+    },
+    {
+      "at": "2026-08-14T05:22:48.519839+00:00",
+      "speaker": "patient_bot",
+      "text": "Yes, that sounds good. Could you tell me"
+    },
+    {
+      "at": "2026-08-14T05:22:49.782768+00:00",
+      "speaker": "practice_agent",
+      "text": "I just need to first..."
+    },
+    {
+      "at": "2026-08-14T05:22:50.070992+00:00",
+      "speaker": "patient_bot",
+      "text": "Of course! Let\u2019s start by getting your first name, please."
+    },
+    {
+      "at": "2026-08-14T05:22:55.855625+00:00",
+      "speaker": "patient_bot",
+      "text": "Thanks!"
+    },
+    {
+      "at": "2026-08-14T05:22:56.003751+00:00",
+      "speaker": "practice_agent",
+      "text": "Great."
+    },
+    {
+      "at": "2026-08-14T05:22:57.160686+00:00",
+      "speaker": "practice_agent",
+      "text": "When is your first name?"
+    },
+    {
+      "at": "2026-08-14T05:22:57.712662+00:00",
+      "speaker": "patient_bot",
+      "text": "My name is Jordan. Could you please let me know your available times for the appointment?"
+    },
+    {
+      "at": "2026-08-14T05:23:06.325708+00:00",
+      "speaker": "practice_agent",
+      "text": "What is your last name?"
+    },
+    {
+      "at": "2026-08-14T05:23:06.387042+00:00",
+      "speaker": "patient_bot",
+      "text": "Actually, I haven\u2019t shared my last name"
+    },
+    {
+      "at": "2026-08-14T05:23:09.924071+00:00",
+      "speaker": "practice_agent",
+      "text": "Once I have that, I can help you with appointment availability."
+    },
+    {
+      "at": "2026-08-14T05:23:10.481263+00:00",
+      "speaker": "patient_bot",
+      "text": "Sure, I understand. My last name is Lee. Now that we have that, could we move on to available times? I prefer Tuesday or Thursday mornings."
+    },
+    {
+      "at": "2026-08-14T05:23:31.426494+00:00",
+      "speaker": "patient_bot",
+      "text": "Just to clarify, I\u2019m not"
+    },
+    {
+      "at": "2026-08-14T05:23:31.494485+00:00",
+      "speaker": "practice_agent",
+      "text": "Your patient profile is set up and your date of birth is July 4th, 2000, for demo purposes."
+    },
+    {
+      "at": "2026-08-14T05:23:33.066345+00:00",
+      "speaker": "practice_agent",
+      "text": "How can I help you today?"
+    },
+    {
+      "at": "2026-08-14T05:23:33.717175+00:00",
+      "speaker": "patient_bot",
+      "text": "Hi, I\u2019d like to schedule a routine annual checkup. Could you let me know your availability on a Tuesday or Thursday morning?"
+    },
+    {
+      "at": "2026-08-14T05:23:46.909609+00:00",
+      "speaker": "patient_bot",
+      "text": "Yes, that\u2019s right."
+    },
+    {
+      "at": "2026-08-14T05:23:46.999565+00:00",
+      "speaker": "practice_agent",
+      "text": "Just to confirm, you'd like to book a general office visit for your routine annual check-up?"
+    },
+    {
+      "at": "2026-08-14T05:23:47.749351+00:00",
+      "speaker": "practice_agent",
+      "text": "Is that right?"
+    },
+    {
+      "at": "2026-08-14T05:23:48.364095+00:00",
+      "speaker": "patient_bot",
+      "text": "Great! Could we start by finding a time that works? Would a Tuesday morning or a Thursday morning suit you better?"
+    },
+    {
+      "at": "2026-08-14T05:24:00.461378+00:00",
+      "speaker": "practice_agent",
+      "text": "We have openings on Tuesday, August eighteenth."
+    },
+    {
+      "at": "2026-08-14T05:24:01.286781+00:00",
+      "speaker": "patient_bot",
+      "text": "Yes, we"
+    },
+    {
+      "at": "2026-08-14T05:24:01.386896+00:00",
+      "speaker": "practice_agent",
+      "text": "In the morning?"
+    },
+    {
+      "at": "2026-08-14T05:24:03.437189+00:00",
+      "speaker": "patient_bot",
+      "text": "I think 9 AM"
+    },
+    {
+      "at": "2026-08-14T05:24:03.560238+00:00",
+      "speaker": "practice_agent",
+      "text": "Would you like 9, 9:30, or 10 a.m.?"
+    },
+    {
+      "at": "2026-08-14T05:24:06.398787+00:00",
+      "speaker": "practice_agent",
+      "text": "All are with your primary providers."
+    },
+    {
+      "at": "2026-08-14T05:24:07.537102+00:00",
+      "speaker": "patient_bot",
+      "text": "Thank you for letting me know."
+    },
+    {
+      "at": "2026-08-14T05:24:07.600241+00:00",
+      "speaker": "practice_agent",
+      "text": "Doctor Zygniew Lukasi."
+    },
+    {
+      "at": "2026-08-14T05:24:09.042516+00:00",
+      "speaker": "patient_bot",
+      "text": "Got it"
+    },
+    {
+      "at": "2026-08-14T05:24:09.196900+00:00",
+      "speaker": "practice_agent",
+      "text": "or Dr. Kelly Noble."
+    },
+    {
+      "at": "2026-08-14T05:24:11.219001+00:00",
+      "speaker": "practice_agent",
+      "text": "Which time works best for you?"
+    },
+    {
+      "at": "2026-08-14T05:24:11.757006+00:00",
+      "speaker": "patient_bot",
+      "text": "Between those options, 9 AM would work best for me. Does that slot fit into your schedule?"
+    },
+    {
+      "at": "2026-08-14T05:24:25.341895+00:00",
+      "speaker": "patient_bot",
+      "text": "Perfect, that"
+    },
+    {
+      "at": "2026-08-14T05:24:25.552641+00:00",
+      "speaker": "practice_agent",
+      "text": "You're all set for Tuesday, August 18th at 9 a.m. with Dr. Zbigniew Lakosky at Pivot Point Orthopedics."
+    },
+    {
+      "at": "2026-08-14T05:24:31.985984+00:00",
+      "speaker": "patient_bot",
+      "text": "Thanks"
+    },
+    {
+      "at": "2026-08-14T05:24:32.138713+00:00",
+      "speaker": "practice_agent",
+      "text": "Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs if you have them."
+    },
+    {
+      "at": "2026-08-14T05:24:35.214517+00:00",
+      "speaker": "practice_agent",
+      "text": "Would you like a text message with your appointment details?"
+    },
+    {
+      "at": "2026-08-14T05:24:35.561449+00:00",
+      "speaker": "patient_bot",
+      "text": "Yes, that would be great. Please send a text message with the details."
+    },
+    {
+      "at": "2026-08-14T05:24:46.424271+00:00",
+      "speaker": "practice_agent",
+      "text": "I sent the appointment details to your phone ending in 8188."
+    },
+    {
+      "at": "2026-08-14T05:24:46.610342+00:00",
+      "speaker": "patient_bot",
+      "text": "Got it, thank you. I\u2019ll confirm once I receive"
+    },
+    {
+      "at": "2026-08-14T05:24:48.388237+00:00",
+      "speaker": "practice_agent",
+      "text": "Let me know if you need anything else."
+    },
+    {
+      "at": "2026-08-14T05:24:48.879489+00:00",
+      "speaker": "patient_bot",
+      "text": "I appreciate that. One more thing\u2014do new patients need to fill out any paperwork before the appointment?"
+    },
+    {
+      "at": "2026-08-14T05:24:59.715526+00:00",
+      "speaker": "practice_agent",
+      "text": "New patients usually need to fill out some paperwork before their first visit."
+    },
+    {
+      "at": "2026-08-14T05:25:02.720064+00:00",
+      "speaker": "patient_bot",
+      "text": "That makes sense."
+    },
+    {
+      "at": "2026-08-14T05:25:02.932543+00:00",
+      "speaker": "practice_agent",
+      "text": "You can complete it when you arrive, so just..."
+    },
+    {
+      "at": "2026-08-14T05:25:03.497141+00:00",
+      "speaker": "practice_agent",
+      "text": "come a bit early."
+    },
+    {
+      "at": "2026-08-14T05:25:03.614718+00:00",
+      "speaker": "patient_bot",
+      "text": "Understood. So I'll plan to arrive a"
+    },
+    {
+      "at": "2026-08-14T05:25:05.789203+00:00",
+      "speaker": "practice_agent",
+      "text": "If you want to fill it out ahead of time..."
+    },
+    {
+      "at": "2026-08-14T05:25:08.762097+00:00",
+      "speaker": "practice_agent",
+      "text": "Let me know and I can ask the clinic to send you the forms."
+    },
+    {
+      "at": "2026-08-14T05:25:09.365130+00:00",
+      "speaker": "patient_bot",
+      "text": "That would be great. Could you send the forms ahead of time? That way I can fill them out before my arrival."
+    },
+    {
+      "at": "2026-08-14T05:25:20.441606+00:00",
+      "speaker": "practice_agent",
+      "text": "I'll let the clinic know you'd like the new patient form sent ahead of time."
+    },
+    {
+      "at": "2026-08-14T05:25:21.974820+00:00",
+      "speaker": "practice_agent",
+      "text": "They'll follow up with you soon."
+    },
+    {
+      "at": "2026-08-14T05:25:22.034802+00:00",
+      "speaker": "patient_bot",
+      "text": "Thank you, I appreciate that"
+    },
+    {
+      "at": "2026-08-14T05:25:24.285538+00:00",
+      "speaker": "practice_agent",
+      "text": "Is there anything else I can help you with today?"
+    },
+    {
+      "at": "2026-08-14T05:25:24.995562+00:00",
+      "speaker": "patient_bot",
+      "text": "No, that covers everything for now. Thank you so much for your help. I'll keep an eye out for the forms and the confirmation."
+    }
+  ]
+}
